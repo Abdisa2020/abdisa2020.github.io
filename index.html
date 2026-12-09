@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abdisa Idris Hamu | Software Engineer</title>
+  <meta name="description" content="Portfolio of Abdisa Idris Hamu, a software engineer with a background in digital banking and payment systems.">
+  <meta name="theme-color" content="#f7f8fa">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    /* Apply the saved theme before first paint to avoid a flash. */
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved === "dark" || saved === "light") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Abdisa Idris</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+        <span id="theme-toggle-label">Dark mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <h1>Abdisa Idris Hamu</h1>
+      <p class="role">Software engineer</p>
+      <p class="lead">I build reliable software, with a background in digital banking and payment systems.</p>
+      <ul class="link-row">
+        <li><a class="btn btn-primary" href="#projects">See projects</a></li>
+        <li><a class="btn" href="#contact">Get in touch</a></li>
+      </ul>
+    </section>
+
+    <section class="section wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>I hold a BSc in Software Engineering from Bahir Dar University and have spent over three years working in digital banking and payment technology, investigating transactions and supporting POS, ATM and digital lending operations.</p>
+      <p>That work taught me how software behaves when real money depends on it. I now build web applications with JavaScript, React, Node.js and SQL, and I am looking for remote software engineering work.</p>
+      <p class="stack"><strong>Tools:</strong> JavaScript, TypeScript, React, Node.js, Java, Spring Boot, SQL, REST APIs, Git, Docker.</p>
+    </section>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <div class="cards">
+        <article class="card card-placeholder">
+          <h3>Project one</h3>
+          <p>A short description of what it does and who it helps goes here.</p>
+          <p class="tags">React, Tailwind CSS</p>
+          <p class="card-note">Live demo and source links coming soon.</p>
+        </article>
+        <article class="card card-placeholder">
+          <h3>Project two</h3>
+          <p>A short description of what it does and who it helps goes here.</p>
+          <p class="tags">Node.js, SQL</p>
+          <p class="card-note">Live demo and source links coming soon.</p>
+        </article>
+        <article class="card card-placeholder">
+          <h3>Project three</h3>
+          <p>A short description of what it does and who it helps goes here.</p>
+          <p class="tags">Java, Spring Boot</p>
+          <p class="card-note">Live demo and source links coming soon.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>The best way to reach me is by email.</p>
+      <ul class="contact-list">
+        <li><a href="mailto:iabdisa121@gmail.com">iabdisa121@gmail.com</a></li>
+        <li><a href="https://github.com/Abdisa2020" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/abdissa-edris/" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://www.credly.com/users/abdisa-idris/badges" rel="noopener noreferrer">Credly badges</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Abdisa Idris Hamu</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
